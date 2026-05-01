@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap');
+.group p{
+    font-family: "Roboto Flex", sans-serif;
+}
+.group button{
+    color: black;
+    background-color: yellow;
+    border:2px solid yellow;
+    padding: 10px 10px 10px 10px;
+    width: 300px;
+    border-radius: 30px;
+    margin: 300px 600px 300px 450px;
+    position: center;
+}
+#w{
+    border:2px solid red;
+    padding: 20px 20px 20px 20px;
+    background-color: skyblue;
+    width: 200px;
+    border-radius: 5px;
+    margin: 10px 0px 0px 100px;
+}
+.group{
+    /*background-color: linear-gradient(170deg,purple,blue,green,black);*/
+    background-image: url('https://i.pinimg.com/videos/thumbnails/originals/d0/0e/7a/d00e7a1d4bc84f4a58d6db7584ba4991.0000000.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: rgb(0, 0, 0);
+    width: 100vw;
+    height: 100vh;
+}

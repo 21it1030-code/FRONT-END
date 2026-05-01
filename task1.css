@@ -1,0 +1,29 @@
+form{
+    display: flex;
+    flex-direction: column;
+    background-image: url(https://media.istockphoto.com/id/485371557/photo/twilight-at-spirit-island.jpg?s=612x612&w=0&k=20&c=FSGliJ4EKFP70Yjpzso0HfRR4WwflC6GKfl4F3Hj7fk=);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100vw;
+    height: 100vh;
+}
+form a{
+    color: black;
+    margin: 1% 30% 0% 30%;
+    border: 0.6px solid grey;
+    padding: 10px;
+    box-shadow: 2px -3px 10px gray; 
+    border-radius: 5px;
+    background-color: aqua;
+}
+h1{
+    text-align: center;
+    color: black;
+    margin: 0% 0% 0% 0%;
+    border: 0.6px solid grey;
+    padding: 10px;
+    box-shadow: 2px -3px 10px gray; 
+    border-radius: 5px;
+    background-color: aqua;
+}

@@ -1,0 +1,16 @@
+h1{
+    color: blue;
+    background-color: aliceblue;
+}
+p{
+    color: brown;
+    background-color: aliceblue;
+}
+table{
+    color: black;
+    background-color: yellow;
+}
+nav table{
+    color: black;
+    background-color: skyblue;
+}

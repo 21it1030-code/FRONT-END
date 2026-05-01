@@ -1,0 +1,12 @@
+#a p{
+    color: red;
+    background-color: rgb(135, 235, 165);
+    border: 2px solid red;
+    background-image: url();
+    
+
+}
+#a h1{
+    text-align: center;
+    text-decoration: underline 2px solid red;
+}
